@@ -695,7 +695,7 @@ a.project:hover .arrow { transform: translate(2px, -2px); }
   .skill-group h3 { flex: 0 0 10.5rem; }
   .skill-group .tags { margin: 0; gap: 0; }
   .tags-lg li { padding: 0; border: 0; font-size: 10pt; color: inherit !important; background: none !important; }
-  .tags-lg li + li::before { content: ", "; }
+  .tags-lg li:not(:last-child)::after { content: ","; margin-right: 0.3em; }
 
   .edu h3 { font-size: 11.5pt; }
 
